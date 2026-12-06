@@ -1,0 +1,13 @@
+atomic-lxqt
+
+This repository is based on the Universal Blue image-template:
+https://github.com/ublue-os/image-template
+
+The image-template is Copyright Universal Blue and contributors and is
+licensed under the Apache License, Version 2.0. A copy of the license is
+available at:
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Files derived from that template include the Justfile, the GitHub Actions
+workflows, the disk configuration and the general repository layout.
